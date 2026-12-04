@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laundromat, lavandería de autoservicio en Cochabamba</title>
+  <meta name="description" content="Laundromat, lavandería de autoservicio en Mayor Rocha y, Cochabamba. Lunes a viernes de 09:30 a 19:00, sábados de 09:30 a 14:00. Teléfono 77420272.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Laundromat">
+  <meta property="og:description" content="Lavandería de autoservicio en Mayor Rocha y, Cochabamba. Lunes a viernes de 09:30 a 19:00, sábados de 09:30 a 14:00.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_BO">
+  <meta property="og:image" content="https://ismadavidaa.github.io/laundromat/assets/maquinas.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LaundryService",
+    "name": "Laundromat",
+    "description": "Lavandería de autoservicio.",
+    "telephone": "+59177420272",
+    "image": "https://ismadavidaa.github.io/laundromat/assets/maquinas.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Mayor Rocha y",
+      "addressLocality": "Cochabamba",
+      "addressCountry": "BO"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -17.3899385,
+      "longitude": -66.1624196
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:30",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:30",
+        "closes": "14:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "22"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#inicio">Laundromat</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu">
+      <a href="#horario">Horario</a>
+      <a href="#donde">Dónde</a>
+      <a class="btn" href="tel:+59177420272">Llamar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <img src="assets/maquinas.jpg" width="1600" height="1068" alt="Fila de lavadoras de Laundromat">
+      <div class="hero-copy">
+        <p class="role">Lavandería de autoservicio</p>
+        <h1>Laundromat</h1>
+        <p class="score">5,0 sobre 22 reseñas.</p>
+        <p class="status" data-status>Consultando el horario…</p>
+        <a class="btn" href="tel:+59177420272">Llamar al 77420272</a>
+        <ol class="hours" id="horario">
+          <li data-days="1,2,3,4,5">
+            <span>Lunes a viernes</span>
+            <strong>09:30 – 19:00</strong>
+          </li>
+          <li data-day="6">
+            <span>Sábado</span>
+            <strong>09:30 – 14:00</strong>
+          </li>
+          <li data-day="0">
+            <span>Domingo</span>
+            <strong>Cerrado</strong>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="room">
+      <img src="assets/secadoras.jpg" width="700" height="510" alt="Secadoras y una lavadora en el salón de Laundromat">
+      <div class="quotes">
+        <blockquote>
+          <p>Excelente auto servicio, si gustas también pueden hacerte el servicio por un precio un poco mayor. Me pareció un servicio muy bueno en relación calidad precio. Lo recomiendo totalmente.</p>
+          <p class="who">Marcelo Pinto</p>
+        </blockquote>
+        <blockquote>
+          <p>Buen lugar para lavar. Económico y rápido. 1 hora el lavado y cerca de 40 minutos el secado. Muy buena atencion</p>
+          <p class="who">Jordan Martínez Sierra</p>
+        </blockquote>
+        <blockquote>
+          <p>Todo excelente! Muy buena atención, todo muy limpio y las máquinas muy nuevas. Un 10!</p>
+          <p class="who">Alejandro Brondino</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="where" id="donde">
+      <div>
+        <h2>Mayor Rocha y</h2>
+        <p>Cochabamba. Plus code JR6Q+22.</p>
+        <p>En el mapa queda en la esquina de Mayor Rocha con José Martí y Tumusla, al lado de la plaza Cobija.</p>
+        <p class="phone"><a href="tel:+59177420272">77420272</a></p>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-17.3899385,-66.1624196">Cómo llegar</a>
+      </div>
+      <iframe title="Mapa de Laundromat" src="https://maps.google.com/maps?q=-17.3899385,-66.1624196&amp;z=17&amp;output=embed" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>Laundromat, Mayor Rocha y, Cochabamba</p>
+    <p>Texto, horario y fotos de la ficha pública de Google.</p>
+  </footer>
+
+  <a class="call-float" href="tel:+59177420272">Llamar</a>
+  <script src="script.js"></script>
+</body>
+</html>
