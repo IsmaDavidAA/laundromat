@@ -13,24 +13,10 @@
   <meta property="og:image" content="https://ismadavidaa.github.io/laundromat/assets/maquinas.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Literata:opsz,wght@7..72,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LaundryService",
-    "name": "Laundromat",
-    "description": "Lavandería de autoservicio.",
-    "telephone": "+59177420272",
-    "image": "https://ismadavidaa.github.io/laundromat/assets/maquinas.jpg",
-    "address": { "@type": "PostalAddress", "streetAddress": "Mayor Rocha y", "addressLocality": "Cochabamba", "addressCountry": "BO" },
-    "geo": { "@type": "GeoCoordinates", "latitude": -17.3899385, "longitude": -66.1624196 },
-    "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:30", "closes": "19:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "14:00" }
-    ],
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "22" }
-  }
+  {"@context":"https://schema.org","@type":"LaundryService","name":"Laundromat","description":"Lavandería de autoservicio.","telephone":"+59177420272","image":"https://ismadavidaa.github.io/laundromat/assets/maquinas.jpg","address":{"@type":"PostalAddress","streetAddress":"Mayor Rocha y","addressLocality":"Cochabamba","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.3899385,"longitude":-66.1624196},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:30","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:30","closes":"14:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"22"}}
   </script>
 </head>
 <body>
@@ -46,43 +32,38 @@
   </header>
   <main>
     <section class="hero" id="inicio">
-      <img src="assets/maquinas.jpg" width="1600" height="1068" alt="Fila de lavadoras Samsung en Laundromat">
       <div class="hero-copy">
-        <p class="role">Lavandería de autoservicio</p>
-        <h1>Una hora de lavado, junto a la plaza Cobija.</h1>
-        <p>5,0 sobre 22 reseñas. Quien no quiere esperar puede dejar la ropa: el servicio atendido cuesta un poco más.</p>
+        <p class="role">Autoservicio, plaza Cobija</p>
+        <h1>Una hora.</h1>
+        <ul class="board" id="tarifas">
+          <li><b>15</b><span>Lavado, 8 kg</span></li>
+          <li><b>8</b><span>Secado</span></li>
+          <li><b>12</b><span>Doblado</span></li>
+        </ul>
         <p class="status" data-status>Consultando el horario…</p>
         <a class="btn" href="tel:+59177420272">Llamar al 77420272</a>
       </div>
+      <img src="assets/maquinas.jpg" width="1600" height="1068" alt="Fila de lavadoras Samsung en Laundromat">
     </section>
 
-    <section class="tarifas" id="tarifas">
-      <h2>Lo que cuesta una carga</h2>
-      <ul class="board">
-        <li><b>Bs 15</b><span>Lavado de 8 kg, cerca de 60 minutos</span></li>
-        <li><b>Bs 8</b><span>Secado, cerca de 40 minutos</span></li>
-        <li><b>Bs 12</b><span>Doblado, si dejas la carga en el mostrador</span></li>
-      </ul>
-      <p class="fine">Los tiempos salen de las reseñas. Los precios son una muestra.</p>
-    </section>
+    <p class="fine">Bolivianos, en una muestra. 5,0 sobre 22 reseñas: el lavado ronda los 60 minutos y el secado, cerca de 40. Quien deja la ropa paga un poco más por el servicio atendido.</p>
 
     <section class="room">
       <img src="assets/secadoras.jpg" width="700" height="510" alt="Secadoras y una lavadora en el salón de Laundromat">
-      <div>
-        <h2>Máquinas nuevas, salón limpio.</h2>
-        <blockquote>
-          <p>Excelente auto servicio, si gustas también pueden hacerte el servicio por un precio un poco mayor. Me pareció un servicio muy bueno en relación calidad precio. Lo recomiendo totalmente.</p>
-          <p class="who">Marcelo Pinto</p>
-        </blockquote>
-        <blockquote>
-          <p>Buen lugar para lavar. Económico y rápido. 1 hora el lavado y cerca de 40 minutos el secado. Muy buena atencion</p>
-          <p class="who">Jordan Martínez Sierra</p>
-        </blockquote>
-        <blockquote>
-          <p>Todo excelente! Muy buena atención, todo muy limpio y las máquinas muy nuevas. Un 10!</p>
-          <p class="who">Alejandro Brondino</p>
-        </blockquote>
-      </div>
+      <blockquote>
+        <p>Buen lugar para lavar. Económico y rápido. 1 hora el lavado y cerca de 40 minutos el secado. Muy buena atencion</p>
+        <p class="who">Jordan Martínez Sierra</p>
+      </blockquote>
+    </section>
+    <section class="more">
+      <blockquote>
+        <p>Excelente auto servicio, si gustas también pueden hacerte el servicio por un precio un poco mayor. Me pareció un servicio muy bueno en relación calidad precio. Lo recomiendo totalmente.</p>
+        <p class="who">Marcelo Pinto</p>
+      </blockquote>
+      <blockquote>
+        <p>Todo excelente! Muy buena atención, todo muy limpio y las máquinas muy nuevas. Un 10!</p>
+        <p class="who">Alejandro Brondino</p>
+      </blockquote>
     </section>
 
     <section class="day" id="horario">
@@ -96,9 +77,8 @@
 
     <section class="where" id="donde">
       <div>
-        <h2>Mayor Rocha y</h2>
-        <p>Cochabamba. Plus code JR6Q+22.</p>
-        <p>En el mapa queda en la esquina de Mayor Rocha con José Martí y Tumusla, al lado de la plaza Cobija.</p>
+        <h2>Mayor Rocha</h2>
+        <p>Esquina con José Martí y Tumusla, al lado de la plaza Cobija. Plus code JR6Q+22.</p>
         <p class="phone"><a href="tel:+59177420272">77420272</a></p>
         <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-17.3899385,-66.1624196">Cómo llegar</a>
       </div>
